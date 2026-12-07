@@ -14,7 +14,7 @@ export function MountainSoundToggle() {
   const fadeTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
-    const audio = new Audio("/audio/bedu-pako.mp3");
+    const audio = new Audio("/audio/bedu-pako.webm");
     audio.loop = true;
     audio.preload = "metadata";
     audio.volume = 0;
