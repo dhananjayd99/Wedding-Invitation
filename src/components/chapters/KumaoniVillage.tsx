@@ -177,7 +177,7 @@ export function KumaoniVillage() {
       <div className="relative z-10 mx-auto max-w-6xl">
         <div className="flex flex-col items-center text-center">
           <span className="text-[11px] font-semibold uppercase tracking-[0.34em] text-[#EAB949]">
-            Explore Kathgodam · Destination Guide
+            Chapter 08 · Explore Kathgodam
           </span>
           <h2 className="mt-3 font-serif text-4xl sm:text-5xl md:text-6xl font-normal tracking-tight text-[#F8F3EA]">
             The Kumaoni Village

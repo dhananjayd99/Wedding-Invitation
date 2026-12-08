@@ -95,7 +95,7 @@ export function DigitalInvitation() {
       <div className="mx-auto max-w-5xl">
         <div className="no-print flex flex-col items-center text-center mb-12">
           <span className="text-[11px] font-semibold uppercase tracking-[0.34em] text-[#EAB949]">
-            Final Keepsake
+            Chapter 07 · Final Keepsake
           </span>
           <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal tracking-tight text-[#F8F3EA]">
             The Digital Invitation

@@ -186,7 +186,7 @@ export const WEDDING_CONFIG = {
       address: "Kathgodam, Uttarakhand",
       attire: "Jewel Tones, Shimmer & Warm Pashmina Shawls",
       culturalNote:
-        "From classic Kumaoni Jhora rhythms to late-evening family choreography as both clans celebrate as one.",
+        "From classic Kumaoni Jhora rhythms to late-evening family choreography.",
       accentColor: "saffron",
     },
     {

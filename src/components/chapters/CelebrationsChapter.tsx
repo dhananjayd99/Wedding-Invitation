@@ -299,7 +299,7 @@ export function CelebrationsChapter() {
         {/* Section Title */}
         <div className="flex flex-col items-center text-center text-[#F8F3EA]">
           <span className="text-[11px] font-semibold uppercase tracking-[0.34em] text-[#EAB949]">
-            Chapter 04 · The Wedding Ledger
+            Chapter 03 · The Wedding Ledger
           </span>
           <h2 className="mt-3 font-serif text-4xl sm:text-5xl md:text-6xl font-normal tracking-tight text-[#F8F3EA]">
             Chholiya, Dhol-Damau &amp; Celebrations

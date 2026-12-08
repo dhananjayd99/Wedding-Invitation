@@ -60,7 +60,7 @@ export function GoluDevtaShrine() {
 
       <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center text-center">
         <span className="text-[11px] font-semibold uppercase tracking-[0.34em] text-[#EAB949]">
-          Sacred Tradition · Chitai Golu Devta
+          Chapter 05 · Chitai Golu Devta
         </span>
         <h2 className="mt-3 font-serif text-4xl sm:text-5xl font-normal tracking-tight text-[#F8F3EA]">
           Ring a Bell of Blessings
