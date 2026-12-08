@@ -4,13 +4,13 @@ import { MountainSoundToggle } from "@/components/audio/MountainSoundToggle";
 import { HeroSection } from "@/components/chapters/HeroSection";
 import { ChapterOne } from "@/components/chapters/ChapterOne";
 import { ChapterTwo } from "@/components/chapters/ChapterTwo";
-import { KumaoniVillage } from "@/components/chapters/KumaoniVillage";
 import { CelebrationsChapter } from "@/components/chapters/CelebrationsChapter";
 import { EditorialGallery } from "@/components/chapters/EditorialGallery";
 import { PahadiDictionary } from "@/components/chapters/PahadiDictionary";
 import { GoluDevtaShrine } from "@/components/chapters/GoluDevtaShrine";
 import { DigitalInvitation } from "@/components/chapters/DigitalInvitation";
 import { CinematicCountdown } from "@/components/countdown/CinematicCountdown";
+import { KumaoniVillage } from "@/components/chapters/KumaoniVillage";
 import { SiteFooter } from "@/components/chapters/SiteFooter";
 
 export default function HomePage() {
@@ -30,13 +30,10 @@ export default function HomePage() {
         {/* Chapter 02 — Two Families, One Story */}
         <ChapterTwo />
 
-        {/* Chapter 03 — Interactive Kumaoni Village */}
-        <KumaoniVillage />
-
-        {/* Chapter 04 — The Wedding Ledger (Chholiya, Dhol-Damau & Celebrations) */}
+        {/* The Wedding Ledger (Chholiya, Dhol-Damau & Celebrations) */}
         <CelebrationsChapter />
 
-        {/* Chapter 05 — Editorial Portraits */}
+        {/* Editorial Portraits */}
         <EditorialGallery />
 
         {/* Cultural Keepsake — Interactive Pahadi Dictionary */}
@@ -48,8 +45,11 @@ export default function HomePage() {
         {/* Final Keepsake — The Digital Invitation with Scannable QR */}
         <DigitalInvitation />
 
-        {/* 2. Cinematic Countdown — Moved to the final page */}
+        {/* 2. Cinematic Countdown — The Mountains Are Waiting */}
         <CinematicCountdown />
+
+        {/* Last Page — The Kumaoni Village */}
+        <KumaoniVillage />
       </main>
 
       <SiteFooter />

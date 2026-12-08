@@ -62,7 +62,10 @@ export function ChapterTwo() {
               <h3 className="mt-2 font-serif text-3xl sm:text-4xl text-[#1A1614]">
                 {WEDDING_CONFIG.couple.groom.fullName}
               </h3>
-              <p className="mt-1 text-xs uppercase tracking-[0.2em] text-[#6B5A50]">
+              <p className="mt-1.5 text-xs uppercase tracking-[0.16em] text-[#6B5A50]">
+                {WEDDING_CONFIG.couple.groom.grandparentsLine}
+              </p>
+              <p className="mt-1 text-xs uppercase tracking-[0.16em] font-medium text-[#4E423B]">
                 {WEDDING_CONFIG.couple.groom.parentsPlaceholder}
               </p>
               <p className="mt-3.5 text-sm leading-relaxed text-[#4E423B]">
@@ -81,7 +84,7 @@ export function ChapterTwo() {
               <h3 className="mt-2 font-serif text-3xl sm:text-4xl text-[#1A1614]">
                 {WEDDING_CONFIG.couple.bride.fullName}
               </h3>
-              <p className="mt-1 text-xs uppercase tracking-[0.2em] text-[#6B5A50]">
+              <p className="mt-1.5 text-xs uppercase tracking-[0.16em] font-medium text-[#4E423B]">
                 {WEDDING_CONFIG.couple.bride.parentsPlaceholder}
               </p>
               <p className="mt-3.5 text-sm leading-relaxed text-[#4E423B]">

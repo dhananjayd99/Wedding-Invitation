@@ -7,13 +7,13 @@ const CHAPTER_STOPS = [
   { id: "hero", label: "Dawn" },
   { id: "chapter-01", label: "Aipan" },
   { id: "chapter-02", label: "Pichora" },
-  { id: "kumaoni-village", label: "Village" },
   { id: "celebrations", label: "Patra" },
   { id: "gallery", label: "Portraits" },
   { id: "pahadi-dictionary", label: "Glossary" },
   { id: "golu-shrine", label: "Shrine" },
   { id: "invitation", label: "Keepsake" },
   { id: "the-mountains-wait", label: "Waiting" },
+  { id: "kumaoni-village", label: "Village" },
 ];
 
 export function MountainProgressRail() {

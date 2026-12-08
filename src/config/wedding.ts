@@ -23,14 +23,18 @@ export const WEDDING_CONFIG = {
       lastName: "Joshi",
       fullName: "Aayush Joshi",
       family: "Joshi Family",
-      parentsPlaceholder: "Son of Smt. & Shri Joshi",
+      grandparentsLine:
+        "Grandson of Late Shri Prem Chandra Joshi & Late Smt. Champa Joshi",
+      parentsPlaceholder:
+        "Son of Late Shri Rajeev Joshi & Smt. Kunjan Joshi",
     },
     bride: {
       firstName: "Pooja",
       lastName: "Pathak",
       fullName: "Pooja Pathak",
       family: "Pathak Family",
-      parentsPlaceholder: "Daughter of Smt. & Shri Pathak",
+      parentsPlaceholder:
+        "Daughter of Shri N.C. Pathak & Smt. Deepa Pathak",
     },
   },
   familiesDisplay: "Joshi & Pathak Families",

@@ -8,13 +8,13 @@ const NAV_LINKS = [
   { href: "#hero", label: "Begin" },
   { href: "#chapter-01", label: "Story" },
   { href: "#chapter-02", label: "Families" },
-  { href: "#kumaoni-village", label: "Village" },
   { href: "#celebrations", label: "Patra" },
   { href: "#gallery", label: "Portraits" },
   { href: "#pahadi-dictionary", label: "Glossary" },
   { href: "#golu-shrine", label: "Shrine" },
   { href: "#invitation", label: "Invite" },
   { href: "#the-mountains-wait", label: "Countdown" },
+  { href: "#kumaoni-village", label: "Village" },
 ];
 
 export function HeaderNav() {
