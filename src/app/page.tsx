@@ -36,11 +36,11 @@ export default function HomePage() {
         {/* Editorial Portraits */}
         <EditorialGallery />
 
-        {/* Cultural Keepsake — Interactive Pahadi Dictionary */}
-        <PahadiDictionary />
-
         {/* Sacred Tradition — Golu Devta Brass Bell Shrine */}
         <GoluDevtaShrine />
+
+        {/* Cultural Keepsake — Interactive Pahadi Dictionary */}
+        <PahadiDictionary />
 
         {/* Final Keepsake — The Digital Invitation with Scannable QR */}
         <DigitalInvitation />
