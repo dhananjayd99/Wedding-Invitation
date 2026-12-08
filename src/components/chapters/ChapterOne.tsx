@@ -103,18 +103,6 @@ export function ChapterOne() {
               now blooms into five winter days of celebration at the gateway to
               Nainital.
             </p>
-
-            <div className="mt-8 w-full rounded-xl border border-[#8C161B]/25 bg-[#EFE5D3] p-4">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#8C161B]">
-                First Sacred Gathering
-              </p>
-              <p className="mt-1 font-serif text-lg text-[#1A1614]">
-                Swal Pathai · 25 January 2027 at 11:00 AM IST
-              </p>
-              <p className="text-xs text-[#5E4F47]">
-                Joshi Bhawan, Opposite Gurudwara, Nainital Road, Kathgodam
-              </p>
-            </div>
           </motion.div>
         </div>
       </div>

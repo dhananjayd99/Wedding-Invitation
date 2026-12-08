@@ -7,7 +7,6 @@ import { WEDDING_CONFIG } from "@/config/wedding";
 const NAV_LINKS = [
   { href: "#hero", label: "Begin" },
   { href: "#chapter-01", label: "Story" },
-  { href: "#the-mountains-wait", label: "Countdown" },
   { href: "#chapter-02", label: "Families" },
   { href: "#kumaoni-village", label: "Village" },
   { href: "#celebrations", label: "Patra" },
@@ -15,6 +14,7 @@ const NAV_LINKS = [
   { href: "#pahadi-dictionary", label: "Glossary" },
   { href: "#golu-shrine", label: "Shrine" },
   { href: "#invitation", label: "Invite" },
+  { href: "#the-mountains-wait", label: "Countdown" },
 ];
 
 export function HeaderNav() {

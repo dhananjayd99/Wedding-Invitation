@@ -3,7 +3,6 @@ import { MountainProgressRail } from "@/components/navigation/MountainProgressRa
 import { MountainSoundToggle } from "@/components/audio/MountainSoundToggle";
 import { HeroSection } from "@/components/chapters/HeroSection";
 import { ChapterOne } from "@/components/chapters/ChapterOne";
-import { CinematicCountdown } from "@/components/countdown/CinematicCountdown";
 import { ChapterTwo } from "@/components/chapters/ChapterTwo";
 import { KumaoniVillage } from "@/components/chapters/KumaoniVillage";
 import { CelebrationsChapter } from "@/components/chapters/CelebrationsChapter";
@@ -11,6 +10,8 @@ import { EditorialGallery } from "@/components/chapters/EditorialGallery";
 import { PahadiDictionary } from "@/components/chapters/PahadiDictionary";
 import { GoluDevtaShrine } from "@/components/chapters/GoluDevtaShrine";
 import { DigitalInvitation } from "@/components/chapters/DigitalInvitation";
+import { CinematicCountdown } from "@/components/countdown/CinematicCountdown";
+import { SiteFooter } from "@/components/chapters/SiteFooter";
 
 export default function HomePage() {
   return (
@@ -25,9 +26,6 @@ export default function HomePage() {
 
         {/* Chapter 01 — The Himalayan Beginning */}
         <ChapterOne />
-
-        {/* 2. Cinematic Countdown — Dedicated full-width section between Chapter 01 & Chapter 02 */}
-        <CinematicCountdown />
 
         {/* Chapter 02 — Two Families, One Story */}
         <ChapterTwo />
@@ -49,7 +47,12 @@ export default function HomePage() {
 
         {/* Final Keepsake — The Digital Invitation with Scannable QR */}
         <DigitalInvitation />
+
+        {/* 2. Cinematic Countdown — Moved to the final page */}
+        <CinematicCountdown />
       </main>
+
+      <SiteFooter />
     </div>
   );
 }
