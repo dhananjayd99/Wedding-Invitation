@@ -26,7 +26,7 @@ const LANDMARKS: VillageLandmark[] = [
   {
     id: "joshi-bhawan",
     title: "Joshi Bhawan",
-    kumaoniTag: "खोली और स्वाल पथाई",
+    kumaoniTag: "स्वाल पथाई",
     subtitle: "Opposite Gurudwara, Nainital Road",
     description:
       "Where the wedding week awakens on 25 January at 11:00 AM with Swal Pathai, freshly hand-painted Aipan thresholds, and warm family welcomes.",
@@ -59,7 +59,7 @@ const LANDMARKS: VillageLandmark[] = [
   {
     id: "vatika",
     title: "Vatika Gardens",
-    kumaoniTag: "संगीत और आशीर्वाद",
+    kumaoniTag: "Sangeet & Reception",
     subtitle: "Vatika Banquet Hall, Kathgodam",
     description:
       "Our grand celebration grounds for Sangeet folk rhythms (28 Jan) and the candlelit Reception finale (29 Jan, 6:00 PM).",

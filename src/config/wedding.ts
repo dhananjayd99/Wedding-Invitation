@@ -156,7 +156,7 @@ export const WEDDING_CONFIG = {
       address: "Kathgodam, Uttarakhand",
       attire: "Emerald Pine, Olive & Pichora Saffron",
       culturalNote:
-        "Intricate henna motifs inspired by Aipan geometry and Buransh blossoms, accompanied by warm kahwa and acoustic Pahadi folk.",
+        "Intricate henna motifs inspired by Aipan geometry and Buransh blossoms, accompanied by warm jaggery tea, buransh juice, and acoustic Pahadi folk.",
       accentColor: "mehandi",
     },
     {
