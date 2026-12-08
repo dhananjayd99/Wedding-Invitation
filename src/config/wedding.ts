@@ -40,7 +40,7 @@ export const WEDDING_CONFIG = {
     {
       label: "Family Contact I",
       name: "Joshi & Pathak Hospitality Desk",
-      phone: "94103354500",
+      phone: "9410334500",
     },
     {
       label: "Family Contact II",

@@ -3,12 +3,14 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import QRCode from "qrcode";
-import { ArrowUp, Check, Phone, Printer, QrCode, Share2 } from "lucide-react";
+import { ArrowUp, Check, Download, Phone, QrCode, Share2 } from "lucide-react";
 import { WEDDING_CONFIG } from "@/config/wedding";
 import { AipanMotif } from "@/components/artwork/AipanMotif";
+import { generateDigitalInvitePng } from "@/lib/generate-invite-image";
 
 export function DigitalInvitation() {
   const [copied, setCopied] = useState(false);
+  const [downloading, setDownloading] = useState(false);
   const [qrDataUrl, setQrDataUrl] = useState<string | null>(null);
   const portrait = WEDDING_CONFIG.photos[5];
 
@@ -59,6 +61,29 @@ export function DigitalInvitation() {
       await navigator.clipboard.writeText(shareUrl);
       setCopied(true);
       window.setTimeout(() => setCopied(false), 2600);
+    }
+  }
+
+  async function handleDownloadImage() {
+    if (downloading) return;
+    setDownloading(true);
+    try {
+      const targetUrl =
+        typeof window !== "undefined"
+          ? window.location.origin + window.location.pathname
+          : "https://ek-pahadi-kahani.vercel.app";
+
+      const blob = await generateDigitalInvitePng(targetUrl);
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Aayush-Pooja-Wedding-Invitation.png";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 1500);
+    } finally {
+      setDownloading(false);
     }
   }
 
@@ -229,11 +254,14 @@ export function DigitalInvitation() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => window.print()}
-                  className="inline-flex items-center gap-2 rounded-full border border-[#1A1614]/25 px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#1A1614] hover:border-[#9A2A1D] hover:text-[#9A2A1D] transition-colors"
+                  onClick={() => void handleDownloadImage()}
+                  disabled={downloading}
+                  className="inline-flex items-center gap-2 rounded-full border border-[#1A1614]/25 px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.2em] text-[#1A1614] hover:border-[#9A2A1D] hover:text-[#9A2A1D] transition-colors disabled:opacity-60"
                 >
-                  <Printer className="h-4 w-4" />
-                  Print Keepsake
+                  <Download className="h-4 w-4" />
+                  {downloading
+                    ? "Preparing Invite..."
+                    : "Download Invite Image"}
                 </button>
               </div>
             </div>
